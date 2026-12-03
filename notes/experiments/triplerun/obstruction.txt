@@ -1,0 +1,1 @@
+vertices,paths,partitions: 28 20 0

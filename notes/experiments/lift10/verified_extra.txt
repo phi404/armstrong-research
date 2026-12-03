@@ -1,0 +1,2 @@
+10 words 512 distinct files 136
+12 words 121 distinct files 66

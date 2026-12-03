@@ -1,0 +1,7 @@
+range 0 10 commit 4 0.11
+range 4 14 commit 8 0.26
+range 8 18 commit 12 0.67
+range 12 22 commit 16 1.56
+range 16 26 commit 20 3.14
+range 20 30 commit 24 5.53
+halt 24 34 timeout/unknown 27.15

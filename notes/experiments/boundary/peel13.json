@@ -1,0 +1,1332 @@
+[
+ {
+  "lo": 0,
+  "hi": 1,
+  "points": 13,
+  "forward": 0,
+  "reverse": 0,
+  "kept": 0,
+  "adaptive": 0,
+  "chamber_loss_lower_bound": 13
+ },
+ {
+  "lo": 2,
+  "hi": 2,
+  "points": 78,
+  "forward": 6,
+  "reverse": 0,
+  "kept": 78,
+  "adaptive": 78,
+  "chamber_loss_lower_bound": 0
+ },
+ {
+  "lo": 3,
+  "hi": 3,
+  "points": 364,
+  "forward": 21,
+  "reverse": 0,
+  "kept": 273,
+  "adaptive": 364,
+  "chamber_loss_lower_bound": 0
+ },
+ {
+  "lo": 4,
+  "hi": 4,
+  "points": 1365,
+  "forward": 72,
+  "reverse": 0,
+  "kept": 936,
+  "adaptive": 1365,
+  "chamber_loss_lower_bound": 0
+ },
+ {
+  "lo": 5,
+  "hi": 5,
+  "points": 4368,
+  "forward": 192,
+  "reverse": 0,
+  "kept": 2496,
+  "adaptive": 4368,
+  "chamber_loss_lower_bound": 0
+ },
+ {
+  "lo": 6,
+  "hi": 6,
+  "points": 12376,
+  "forward": 481,
+  "reverse": 45,
+  "kept": 6253,
+  "adaptive": 12376,
+  "chamber_loss_lower_bound": 0
+ },
+ {
+  "lo": 7,
+  "hi": 7,
+  "points": 31824,
+  "forward": 956,
+  "reverse": 472,
+  "kept": 12428,
+  "adaptive": 31824,
+  "chamber_loss_lower_bound": 0
+ },
+ {
+  "lo": 8,
+  "hi": 8,
+  "points": 75582,
+  "forward": 1989,
+  "reverse": 989,
+  "kept": 25857,
+  "adaptive": 75582,
+  "chamber_loss_lower_bound": 0
+ },
+ {
+  "lo": 9,
+  "hi": 9,
+  "points": 167960,
+  "forward": 5209,
+  "reverse": 2136,
+  "kept": 67717,
+  "adaptive": 167960,
+  "chamber_loss_lower_bound": 0
+ },
+ {
+  "lo": 10,
+  "hi": 10,
+  "points": 352716,
+  "forward": 14357,
+  "reverse": 7246,
+  "kept": 186641,
+  "adaptive": 352716,
+  "chamber_loss_lower_bound": 0
+ },
+ {
+  "lo": 11,
+  "hi": 11,
+  "points": 705432,
+  "forward": 36893,
+  "reverse": 24061,
+  "kept": 479609,
+  "adaptive": 705432,
+  "chamber_loss_lower_bound": 0
+ },
+ {
+  "lo": 12,
+  "hi": 12,
+  "points": 1352078,
+  "forward": 91475,
+  "reverse": 104006,
+  "kept": 1352078,
+  "adaptive": 1352078,
+  "chamber_loss_lower_bound": 0
+ },
+ {
+  "lo": 13,
+  "hi": 14,
+  "points": 6953388,
+  "forward": 532514,
+  "reverse": 533810,
+  "kept": 6939530,
+  "adaptive": 6946108,
+  "chamber_loss_lower_bound": 1833
+ },
+ {
+  "lo": 15,
+  "hi": 15,
+  "points": 7725224,
+  "forward": 594248,
+  "reverse": 581664,
+  "kept": 7725224,
+  "adaptive": 7725224,
+  "chamber_loss_lower_bound": 0
+ },
+ {
+  "lo": 16,
+  "hi": 16,
+  "points": 13033527,
+  "forward": 804949,
+  "reverse": 877720,
+  "kept": 11410360,
+  "adaptive": 13033527,
+  "chamber_loss_lower_bound": 0
+ },
+ {
+  "lo": 17,
+  "hi": 17,
+  "points": 21457800,
+  "forward": 1187870,
+  "reverse": 1201351,
+  "kept": 15617563,
+  "adaptive": 21451027,
+  "chamber_loss_lower_bound": 234
+ },
+ {
+  "lo": 18,
+  "hi": 18,
+  "points": 34544874,
+  "forward": 1869288,
+  "reverse": 1632385,
+  "kept": 24300744,
+  "adaptive": 33430293,
+  "chamber_loss_lower_bound": 3237
+ },
+ {
+  "lo": 19,
+  "hi": 19,
+  "points": 54478788,
+  "forward": 2813762,
+  "reverse": 2315681,
+  "kept": 36578906,
+  "adaptive": 49425441,
+  "chamber_loss_lower_bound": 1755
+ },
+ {
+  "lo": 20,
+  "hi": 20,
+  "points": 84290427,
+  "forward": 4099996,
+  "reverse": 3700230,
+  "kept": 53299948,
+  "adaptive": 82485442,
+  "chamber_loss_lower_bound": 442
+ },
+ {
+  "lo": 21,
+  "hi": 21,
+  "points": 128117496,
+  "forward": 6218961,
+  "reverse": 5751507,
+  "kept": 80846493,
+  "adaptive": 127857769,
+  "chamber_loss_lower_bound": 299
+ },
+ {
+  "lo": 22,
+  "hi": 22,
+  "points": 191521200,
+  "forward": 9974074,
+  "reverse": 8715880,
+  "kept": 129662962,
+  "adaptive": 191509331,
+  "chamber_loss_lower_bound": 78
+ },
+ {
+  "lo": 23,
+  "hi": 23,
+  "points": 281865168,
+  "forward": 16148736,
+  "reverse": 14192486,
+  "kept": 209933568,
+  "adaptive": 281865064,
+  "chamber_loss_lower_bound": 26
+ },
+ {
+  "lo": 24,
+  "hi": 24,
+  "points": 408760716,
+  "forward": 26605696,
+  "reverse": 24117646,
+  "kept": 345874048,
+  "adaptive": 408760716,
+  "chamber_loss_lower_bound": 0
+ },
+ {
+  "lo": 25,
+  "hi": 25,
+  "points": 584580360,
+  "forward": 43126816,
+  "reverse": 44967720,
+  "kept": 584580360,
+  "adaptive": 584580360,
+  "chamber_loss_lower_bound": 0
+ },
+ {
+  "lo": 26,
+  "hi": 27,
+  "points": 1974872770,
+  "forward": 151772850,
+  "reverse": 151850061,
+  "kept": 1974050793,
+  "adaptive": 1974208509,
+  "chamber_loss_lower_bound": 47723
+ },
+ {
+  "lo": 28,
+  "hi": 28,
+  "points": 1583347272,
+  "forward": 121795944,
+  "reverse": 119901381,
+  "kept": 1583347272,
+  "adaptive": 1583347272,
+  "chamber_loss_lower_bound": 0
+ },
+ {
+  "lo": 29,
+  "hi": 29,
+  "points": 2155370724,
+  "forward": 143409842,
+  "reverse": 152127372,
+  "kept": 1977655836,
+  "adaptive": 2155370724,
+  "chamber_loss_lower_bound": 0
+ },
+ {
+  "lo": 30,
+  "hi": 30,
+  "points": 2901861898,
+  "forward": 179245449,
+  "reverse": 182328950,
+  "kept": 2370276350,
+  "adaptive": 2901816346,
+  "chamber_loss_lower_bound": 936
+ },
+ {
+  "lo": 31,
+  "hi": 31,
+  "points": 3865682184,
+  "forward": 234295931,
+  "reverse": 222885067,
+  "kept": 3045847103,
+  "adaptive": 3845842260,
+  "chamber_loss_lower_bound": 288392
+ },
+ {
+  "lo": 32,
+  "hi": 32,
+  "points": 5097293565,
+  "forward": 300325030,
+  "reverse": 279735663,
+  "kept": 3904225390,
+  "adaptive": 4796188280,
+  "chamber_loss_lower_bound": 391534
+ },
+ {
+  "lo": 33,
+  "hi": 33,
+  "points": 6655371736,
+  "forward": 381089197,
+  "reverse": 367613828,
+  "kept": 4954159561,
+  "adaptive": 6434818806,
+  "chamber_loss_lower_bound": 220831
+ },
+ {
+  "lo": 34,
+  "hi": 34,
+  "points": 8607290562,
+  "forward": 496854578,
+  "reverse": 484591179,
+  "kept": 6459109514,
+  "adaptive": 8575495669,
+  "chamber_loss_lower_bound": 106782
+ },
+ {
+  "lo": 35,
+  "hi": 35,
+  "points": 11029427916,
+  "forward": 663139626,
+  "reverse": 627731904,
+  "kept": 8620815138,
+  "adaptive": 11028362514,
+  "chamber_loss_lower_bound": 20878
+ },
+ {
+  "lo": 36,
+  "hi": 36,
+  "points": 14007239753,
+  "forward": 888849391,
+  "reverse": 847725992,
+  "kept": 11555042083,
+  "adaptive": 14007236789,
+  "chamber_loss_lower_bound": 234
+ },
+ {
+  "lo": 37,
+  "hi": 37,
+  "points": 17635048080,
+  "forward": 1222752552,
+  "reverse": 1172105222,
+  "kept": 15895783176,
+  "adaptive": 17635048080,
+  "chamber_loss_lower_bound": 0
+ },
+ {
+  "lo": 38,
+  "hi": 38,
+  "points": 22015489860,
+  "forward": 1655317487,
+  "reverse": 1693499220,
+  "kept": 22015489860,
+  "adaptive": 22015489860,
+  "chamber_loss_lower_bound": 0
+ },
+ {
+  "lo": 39,
+  "hi": 40,
+  "points": 60738913534,
+  "forward": 4670212018,
+  "reverse": 4671016630,
+  "kept": 60723216190,
+  "adaptive": 60725754817,
+  "chamber_loss_lower_bound": 382291
+ },
+ {
+  "lo": 41,
+  "hi": 41,
+  "points": 40800965712,
+  "forward": 3138535824,
+  "reverse": 3100858986,
+  "kept": 40800965712,
+  "adaptive": 40800965712,
+  "chamber_loss_lower_bound": 0
+ },
+ {
+  "lo": 42,
+  "hi": 42,
+  "points": 49342556770,
+  "forward": 3419632260,
+  "reverse": 3555022097,
+  "kept": 46215287261,
+  "adaptive": 49342556770,
+  "chamber_loss_lower_bound": 0
+ },
+ {
+  "lo": 43,
+  "hi": 43,
+  "points": 59226304644,
+  "forward": 3884928710,
+  "reverse": 3933784830,
+  "kept": 51139202790,
+  "adaptive": 59226163412,
+  "chamber_loss_lower_bound": 2184
+ },
+ {
+  "lo": 44,
+  "hi": 44,
+  "points": 70569289518,
+  "forward": 4543841911,
+  "reverse": 4434001287,
+  "kept": 59069944843,
+  "adaptive": 70468295027,
+  "chamber_loss_lower_bound": 1341392
+ },
+ {
+  "lo": 45,
+  "hi": 45,
+  "points": 83480842172,
+  "forward": 5267787356,
+  "reverse": 5095359182,
+  "kept": 68481235628,
+  "adaptive": 81322782489,
+  "chamber_loss_lower_bound": 9375834
+ },
+ {
+  "lo": 46,
+  "hi": 46,
+  "points": 98058568686,
+  "forward": 6088085707,
+  "reverse": 6000950664,
+  "kept": 79145114191,
+  "adaptive": 94418376416,
+  "chamber_loss_lower_bound": 6380816
+ },
+ {
+  "lo": 47,
+  "hi": 47,
+  "points": 114384123360,
+  "forward": 7160942316,
+  "reverse": 7093806998,
+  "kept": 93092250108,
+  "adaptive": 113815916201,
+  "chamber_loss_lower_bound": 2757287
+ },
+ {
+  "lo": 48,
+  "hi": 48,
+  "points": 132518842963,
+  "forward": 8509861643,
+  "reverse": 8314461600,
+  "kept": 110628201359,
+  "adaptive": 132501300230,
+  "chamber_loss_lower_bound": 287144
+ },
+ {
+  "lo": 49,
+  "hi": 49,
+  "points": 152499376536,
+  "forward": 10172509490,
+  "reverse": 9984207710,
+  "kept": 132242623370,
+  "adaptive": 152499351316,
+  "chamber_loss_lower_bound": 936
+ },
+ {
+  "lo": 50,
+  "hi": 50,
+  "points": 174333462810,
+  "forward": 12460454969,
+  "reverse": 12175049036,
+  "kept": 161985914597,
+  "adaptive": 174333462810,
+  "chamber_loss_lower_bound": 0
+ },
+ {
+  "lo": 51,
+  "hi": 51,
+  "points": 197996020300,
+  "forward": 15005271227,
+  "reverse": 15230463100,
+  "kept": 197996020300,
+  "adaptive": 197996020300,
+  "chamber_loss_lower_bound": 0
+ },
+ {
+  "lo": 52,
+  "hi": 53,
+  "points": 473947949202,
+  "forward": 36447959188,
+  "reverse": 36450313343,
+  "kept": 473854073459,
+  "adaptive": 473865993692,
+  "chamber_loss_lower_bound": 1380002
+ },
+ {
+  "lo": 54,
+  "hi": 54,
+  "points": 279144232874,
+  "forward": 21472633298,
+  "reverse": 21253908167,
+  "kept": 279144232874,
+  "adaptive": 279144232874,
+  "chamber_loss_lower_bound": 0
+ },
+ {
+  "lo": 55,
+  "hi": 55,
+  "points": 309108497568,
+  "forward": 21921666084,
+  "reverse": 22502734797,
+  "kept": 292535552361,
+  "adaptive": 309108497568,
+  "chamber_loss_lower_bound": 0
+ },
+ {
+  "lo": 56,
+  "hi": 56,
+  "points": 340189958979,
+  "forward": 23046033746,
+  "reverse": 23231766093,
+  "kept": 302012959209,
+  "adaptive": 340189728021,
+  "chamber_loss_lower_bound": 3276
+ },
+ {
+  "lo": 57,
+  "hi": 57,
+  "points": 372123044800,
+  "forward": 24702259770,
+  "reverse": 24388480981,
+  "kept": 321129377010,
+  "adaptive": 371913543599,
+  "chamber_loss_lower_bound": 2757404
+ },
+ {
+  "lo": 58,
+  "hi": 58,
+  "points": 404604233826,
+  "forward": 26429617828,
+  "reverse": 26013792723,
+  "kept": 343585031764,
+  "adaptive": 399147340150,
+  "chamber_loss_lower_bound": 37489894
+ },
+ {
+  "lo": 59,
+  "hi": 59,
+  "points": 437295884532,
+  "forward": 28258835258,
+  "reverse": 28111741796,
+  "kept": 367364858354,
+  "adaptive": 420084536573,
+  "chamber_loss_lower_bound": 42605628
+ },
+ {
+  "lo": 60,
+  "hi": 60,
+  "points": 469831301446,
+  "forward": 30546769344,
+  "reverse": 30505128938,
+  "kept": 397108001472,
+  "adaptive": 466875074432,
+  "chamber_loss_lower_bound": 16767348
+ },
+ {
+  "lo": 61,
+  "hi": 61,
+  "points": 501820961148,
+  "forward": 33210550798,
+  "reverse": 32995039630,
+  "kept": 431737160374,
+  "adaptive": 501728007989,
+  "chamber_loss_lower_bound": 1343576
+ },
+ {
+  "lo": 62,
+  "hi": 62,
+  "points": 532859770950,
+  "forward": 36442123451,
+  "reverse": 36152211899,
+  "kept": 473747604863,
+  "adaptive": 532859673034,
+  "chamber_loss_lower_bound": 2184
+ },
+ {
+  "lo": 63,
+  "hi": 63,
+  "points": 562535186720,
+  "forward": 40828381733,
+  "reverse": 40120364104,
+  "kept": 530768962529,
+  "adaptive": 562535186720,
+  "chamber_loss_lower_bound": 0
+ },
+ {
+  "lo": 64,
+  "hi": 64,
+  "points": 590435974635,
+  "forward": 44911406987,
+  "reverse": 45418151895,
+  "kept": 590435974635,
+  "adaptive": 590435974635,
+  "chamber_loss_lower_bound": 0
+ },
+ {
+  "lo": 65,
+  "hi": 66,
+  "points": 1255491705130,
+  "forward": 96557391983,
+  "reverse": 96559033492,
+  "kept": 1255267435396,
+  "adaptive": 1255292230439,
+  "chamber_loss_lower_bound": 2566798
+ },
+ {
+  "lo": 67,
+  "hi": 67,
+  "points": 659590705644,
+  "forward": 50737746588,
+  "reverse": 50238030196,
+  "kept": 659590705644,
+  "adaptive": 659590705644,
+  "chamber_loss_lower_bound": 0
+ },
+ {
+  "lo": 68,
+  "hi": 68,
+  "points": 676627771326,
+  "forward": 48446033280,
+  "reverse": 49380810802,
+  "kept": 641950540426,
+  "adaptive": 676627771326,
+  "chamber_loss_lower_bound": 0
+ },
+ {
+  "lo": 69,
+  "hi": 69,
+  "points": 690172204228,
+  "forward": 47277831304,
+  "reverse": 47550790204,
+  "kept": 618160272652,
+  "adaptive": 690172001480,
+  "chamber_loss_lower_bound": 3276
+ },
+ {
+  "lo": 70,
+  "hi": 70,
+  "points": 700006907106,
+  "forward": 46795950846,
+  "reverse": 46607712598,
+  "kept": 608347360998,
+  "adaptive": 699803062959,
+  "chamber_loss_lower_bound": 2754128
+ },
+ {
+  "lo": 71,
+  "hi": 71,
+  "points": 705972624864,
+  "forward": 46543463939,
+  "reverse": 46270042601,
+  "kept": 605065031207,
+  "adaptive": 699961169700,
+  "chamber_loss_lower_bound": 37880310
+ },
+ {
+  "lo": 72,
+  "hi": 72,
+  "points": 707972099627,
+  "forward": 46255599170,
+  "reverse": 46255599170,
+  "kept": 601322789210,
+  "adaptive": 676479064716,
+  "chamber_loss_lower_bound": 98386314
+ },
+ {
+  "lo": 73,
+  "hi": 73,
+  "points": 705972624864,
+  "forward": 46270042601,
+  "reverse": 46543463939,
+  "kept": 605065031207,
+  "adaptive": 699961169700,
+  "chamber_loss_lower_bound": 37880310
+ },
+ {
+  "lo": 74,
+  "hi": 74,
+  "points": 700006907106,
+  "forward": 46607712598,
+  "reverse": 46795950846,
+  "kept": 608347360998,
+  "adaptive": 699803062959,
+  "chamber_loss_lower_bound": 2754128
+ },
+ {
+  "lo": 75,
+  "hi": 75,
+  "points": 690172204228,
+  "forward": 47550790204,
+  "reverse": 47277831304,
+  "kept": 618160272652,
+  "adaptive": 690172001480,
+  "chamber_loss_lower_bound": 3276
+ },
+ {
+  "lo": 76,
+  "hi": 76,
+  "points": 676627771326,
+  "forward": 49380810802,
+  "reverse": 48446033280,
+  "kept": 641950540426,
+  "adaptive": 676627771326,
+  "chamber_loss_lower_bound": 0
+ },
+ {
+  "lo": 77,
+  "hi": 77,
+  "points": 659590705644,
+  "forward": 50238030196,
+  "reverse": 50737746588,
+  "kept": 659590705644,
+  "adaptive": 659590705644,
+  "chamber_loss_lower_bound": 0
+ },
+ {
+  "lo": 78,
+  "hi": 79,
+  "points": 1255491705130,
+  "forward": 96559033492,
+  "reverse": 96557391983,
+  "kept": 1255267435396,
+  "adaptive": 1255292230439,
+  "chamber_loss_lower_bound": 2566798
+ },
+ {
+  "lo": 80,
+  "hi": 80,
+  "points": 590435974635,
+  "forward": 45418151895,
+  "reverse": 44911406987,
+  "kept": 590435974635,
+  "adaptive": 590435974635,
+  "chamber_loss_lower_bound": 0
+ },
+ {
+  "lo": 81,
+  "hi": 81,
+  "points": 562535186720,
+  "forward": 40120364104,
+  "reverse": 40828381733,
+  "kept": 530768962529,
+  "adaptive": 562535186720,
+  "chamber_loss_lower_bound": 0
+ },
+ {
+  "lo": 82,
+  "hi": 82,
+  "points": 532859770950,
+  "forward": 36152211899,
+  "reverse": 36442123451,
+  "kept": 473747604863,
+  "adaptive": 532859673034,
+  "chamber_loss_lower_bound": 2184
+ },
+ {
+  "lo": 83,
+  "hi": 83,
+  "points": 501820961148,
+  "forward": 32995039630,
+  "reverse": 33210550798,
+  "kept": 431737160374,
+  "adaptive": 501728007989,
+  "chamber_loss_lower_bound": 1343576
+ },
+ {
+  "lo": 84,
+  "hi": 84,
+  "points": 469831301446,
+  "forward": 30505128938,
+  "reverse": 30546769344,
+  "kept": 397108001472,
+  "adaptive": 466875074432,
+  "chamber_loss_lower_bound": 16767348
+ },
+ {
+  "lo": 85,
+  "hi": 85,
+  "points": 437295884532,
+  "forward": 28111741796,
+  "reverse": 28258835258,
+  "kept": 367364858354,
+  "adaptive": 420084536573,
+  "chamber_loss_lower_bound": 42605628
+ },
+ {
+  "lo": 86,
+  "hi": 86,
+  "points": 404604233826,
+  "forward": 26013792723,
+  "reverse": 26429617828,
+  "kept": 343585031764,
+  "adaptive": 399147340150,
+  "chamber_loss_lower_bound": 37489894
+ },
+ {
+  "lo": 87,
+  "hi": 87,
+  "points": 372123044800,
+  "forward": 24388480981,
+  "reverse": 24702259770,
+  "kept": 321129377010,
+  "adaptive": 371913543599,
+  "chamber_loss_lower_bound": 2757404
+ },
+ {
+  "lo": 88,
+  "hi": 88,
+  "points": 340189958979,
+  "forward": 23231766093,
+  "reverse": 23046033746,
+  "kept": 302012959209,
+  "adaptive": 340189728021,
+  "chamber_loss_lower_bound": 3276
+ },
+ {
+  "lo": 89,
+  "hi": 89,
+  "points": 309108497568,
+  "forward": 22502734797,
+  "reverse": 21921666084,
+  "kept": 292535552361,
+  "adaptive": 309108497568,
+  "chamber_loss_lower_bound": 0
+ },
+ {
+  "lo": 90,
+  "hi": 90,
+  "points": 279144232874,
+  "forward": 21253908167,
+  "reverse": 21472633298,
+  "kept": 279144232874,
+  "adaptive": 279144232874,
+  "chamber_loss_lower_bound": 0
+ },
+ {
+  "lo": 91,
+  "hi": 92,
+  "points": 473947949202,
+  "forward": 36450313343,
+  "reverse": 36447959188,
+  "kept": 473854073459,
+  "adaptive": 473865993692,
+  "chamber_loss_lower_bound": 1380002
+ },
+ {
+  "lo": 93,
+  "hi": 93,
+  "points": 197996020300,
+  "forward": 15230463100,
+  "reverse": 15005271227,
+  "kept": 197996020300,
+  "adaptive": 197996020300,
+  "chamber_loss_lower_bound": 0
+ },
+ {
+  "lo": 94,
+  "hi": 94,
+  "points": 174333462810,
+  "forward": 12175049036,
+  "reverse": 12460454969,
+  "kept": 161985914597,
+  "adaptive": 174333462810,
+  "chamber_loss_lower_bound": 0
+ },
+ {
+  "lo": 95,
+  "hi": 95,
+  "points": 152499376536,
+  "forward": 9984207710,
+  "reverse": 10172509490,
+  "kept": 132242623370,
+  "adaptive": 152499351316,
+  "chamber_loss_lower_bound": 936
+ },
+ {
+  "lo": 96,
+  "hi": 96,
+  "points": 132518842963,
+  "forward": 8314461600,
+  "reverse": 8509861643,
+  "kept": 110628201359,
+  "adaptive": 132501300230,
+  "chamber_loss_lower_bound": 287144
+ },
+ {
+  "lo": 97,
+  "hi": 97,
+  "points": 114384123360,
+  "forward": 7093806998,
+  "reverse": 7160942316,
+  "kept": 93092250108,
+  "adaptive": 113815916201,
+  "chamber_loss_lower_bound": 2757287
+ },
+ {
+  "lo": 98,
+  "hi": 98,
+  "points": 98058568686,
+  "forward": 6000950664,
+  "reverse": 6088085707,
+  "kept": 79145114191,
+  "adaptive": 94418376416,
+  "chamber_loss_lower_bound": 6380816
+ },
+ {
+  "lo": 99,
+  "hi": 99,
+  "points": 83480842172,
+  "forward": 5095359182,
+  "reverse": 5267787356,
+  "kept": 68481235628,
+  "adaptive": 81322782489,
+  "chamber_loss_lower_bound": 9375834
+ },
+ {
+  "lo": 100,
+  "hi": 100,
+  "points": 70569289518,
+  "forward": 4434001287,
+  "reverse": 4543841911,
+  "kept": 59069944843,
+  "adaptive": 70468295027,
+  "chamber_loss_lower_bound": 1341392
+ },
+ {
+  "lo": 101,
+  "hi": 101,
+  "points": 59226304644,
+  "forward": 3933784830,
+  "reverse": 3884928710,
+  "kept": 51139202790,
+  "adaptive": 59226163412,
+  "chamber_loss_lower_bound": 2184
+ },
+ {
+  "lo": 102,
+  "hi": 102,
+  "points": 49342556770,
+  "forward": 3555022097,
+  "reverse": 3419632260,
+  "kept": 46215287261,
+  "adaptive": 49342556770,
+  "chamber_loss_lower_bound": 0
+ },
+ {
+  "lo": 103,
+  "hi": 103,
+  "points": 40800965712,
+  "forward": 3100858986,
+  "reverse": 3138535824,
+  "kept": 40800965712,
+  "adaptive": 40800965712,
+  "chamber_loss_lower_bound": 0
+ },
+ {
+  "lo": 104,
+  "hi": 105,
+  "points": 60738913534,
+  "forward": 4671016630,
+  "reverse": 4670212018,
+  "kept": 60723216190,
+  "adaptive": 60725754817,
+  "chamber_loss_lower_bound": 382291
+ },
+ {
+  "lo": 106,
+  "hi": 106,
+  "points": 22015489860,
+  "forward": 1693499220,
+  "reverse": 1655317487,
+  "kept": 22015489860,
+  "adaptive": 22015489860,
+  "chamber_loss_lower_bound": 0
+ },
+ {
+  "lo": 107,
+  "hi": 107,
+  "points": 17635048080,
+  "forward": 1172105222,
+  "reverse": 1222752552,
+  "kept": 15895783176,
+  "adaptive": 17635048080,
+  "chamber_loss_lower_bound": 0
+ },
+ {
+  "lo": 108,
+  "hi": 108,
+  "points": 14007239753,
+  "forward": 847725992,
+  "reverse": 888849391,
+  "kept": 11555042083,
+  "adaptive": 14007236789,
+  "chamber_loss_lower_bound": 234
+ },
+ {
+  "lo": 109,
+  "hi": 109,
+  "points": 11029427916,
+  "forward": 627731904,
+  "reverse": 663139626,
+  "kept": 8620815138,
+  "adaptive": 11028362514,
+  "chamber_loss_lower_bound": 20878
+ },
+ {
+  "lo": 110,
+  "hi": 110,
+  "points": 8607290562,
+  "forward": 484591179,
+  "reverse": 496854578,
+  "kept": 6459109514,
+  "adaptive": 8575495669,
+  "chamber_loss_lower_bound": 106782
+ },
+ {
+  "lo": 111,
+  "hi": 111,
+  "points": 6655371736,
+  "forward": 367613828,
+  "reverse": 381089197,
+  "kept": 4954159561,
+  "adaptive": 6434818806,
+  "chamber_loss_lower_bound": 220831
+ },
+ {
+  "lo": 112,
+  "hi": 112,
+  "points": 5097293565,
+  "forward": 279735663,
+  "reverse": 300325030,
+  "kept": 3904225390,
+  "adaptive": 4796188280,
+  "chamber_loss_lower_bound": 391534
+ },
+ {
+  "lo": 113,
+  "hi": 113,
+  "points": 3865682184,
+  "forward": 222885067,
+  "reverse": 234295931,
+  "kept": 3045847103,
+  "adaptive": 3845842260,
+  "chamber_loss_lower_bound": 288392
+ },
+ {
+  "lo": 114,
+  "hi": 114,
+  "points": 2901861898,
+  "forward": 182328950,
+  "reverse": 179245449,
+  "kept": 2370276350,
+  "adaptive": 2901816346,
+  "chamber_loss_lower_bound": 936
+ },
+ {
+  "lo": 115,
+  "hi": 115,
+  "points": 2155370724,
+  "forward": 152127372,
+  "reverse": 143409842,
+  "kept": 1977655836,
+  "adaptive": 2155370724,
+  "chamber_loss_lower_bound": 0
+ },
+ {
+  "lo": 116,
+  "hi": 116,
+  "points": 1583347272,
+  "forward": 119901381,
+  "reverse": 121795944,
+  "kept": 1583347272,
+  "adaptive": 1583347272,
+  "chamber_loss_lower_bound": 0
+ },
+ {
+  "lo": 117,
+  "hi": 118,
+  "points": 1974872770,
+  "forward": 151850061,
+  "reverse": 151772850,
+  "kept": 1974050793,
+  "adaptive": 1974208509,
+  "chamber_loss_lower_bound": 47723
+ },
+ {
+  "lo": 119,
+  "hi": 119,
+  "points": 584580360,
+  "forward": 44967720,
+  "reverse": 43126816,
+  "kept": 584580360,
+  "adaptive": 584580360,
+  "chamber_loss_lower_bound": 0
+ },
+ {
+  "lo": 120,
+  "hi": 120,
+  "points": 408760716,
+  "forward": 24117646,
+  "reverse": 26605696,
+  "kept": 345874048,
+  "adaptive": 408760716,
+  "chamber_loss_lower_bound": 0
+ },
+ {
+  "lo": 121,
+  "hi": 121,
+  "points": 281865168,
+  "forward": 14192486,
+  "reverse": 16148736,
+  "kept": 209933568,
+  "adaptive": 281865064,
+  "chamber_loss_lower_bound": 26
+ },
+ {
+  "lo": 122,
+  "hi": 122,
+  "points": 191521200,
+  "forward": 8715880,
+  "reverse": 9974074,
+  "kept": 129662962,
+  "adaptive": 191509331,
+  "chamber_loss_lower_bound": 78
+ },
+ {
+  "lo": 123,
+  "hi": 123,
+  "points": 128117496,
+  "forward": 5751507,
+  "reverse": 6218961,
+  "kept": 80846493,
+  "adaptive": 127857769,
+  "chamber_loss_lower_bound": 299
+ },
+ {
+  "lo": 124,
+  "hi": 124,
+  "points": 84290427,
+  "forward": 3700230,
+  "reverse": 4099996,
+  "kept": 53299948,
+  "adaptive": 82485442,
+  "chamber_loss_lower_bound": 442
+ },
+ {
+  "lo": 125,
+  "hi": 125,
+  "points": 54478788,
+  "forward": 2315681,
+  "reverse": 2813762,
+  "kept": 36578906,
+  "adaptive": 49425441,
+  "chamber_loss_lower_bound": 1755
+ },
+ {
+  "lo": 126,
+  "hi": 126,
+  "points": 34544874,
+  "forward": 1632385,
+  "reverse": 1869288,
+  "kept": 24300744,
+  "adaptive": 33430293,
+  "chamber_loss_lower_bound": 3237
+ },
+ {
+  "lo": 127,
+  "hi": 127,
+  "points": 21457800,
+  "forward": 1201351,
+  "reverse": 1187870,
+  "kept": 15617563,
+  "adaptive": 21451027,
+  "chamber_loss_lower_bound": 234
+ },
+ {
+  "lo": 128,
+  "hi": 128,
+  "points": 13033527,
+  "forward": 877720,
+  "reverse": 804949,
+  "kept": 11410360,
+  "adaptive": 13033527,
+  "chamber_loss_lower_bound": 0
+ },
+ {
+  "lo": 129,
+  "hi": 129,
+  "points": 7725224,
+  "forward": 581664,
+  "reverse": 594248,
+  "kept": 7725224,
+  "adaptive": 7725224,
+  "chamber_loss_lower_bound": 0
+ },
+ {
+  "lo": 130,
+  "hi": 131,
+  "points": 6953388,
+  "forward": 533810,
+  "reverse": 532514,
+  "kept": 6939530,
+  "adaptive": 6946108,
+  "chamber_loss_lower_bound": 1833
+ },
+ {
+  "lo": 132,
+  "hi": 132,
+  "points": 1352078,
+  "forward": 104006,
+  "reverse": 91475,
+  "kept": 1352078,
+  "adaptive": 1352078,
+  "chamber_loss_lower_bound": 0
+ },
+ {
+  "lo": 133,
+  "hi": 133,
+  "points": 705432,
+  "forward": 24061,
+  "reverse": 36893,
+  "kept": 479609,
+  "adaptive": 705432,
+  "chamber_loss_lower_bound": 0
+ },
+ {
+  "lo": 134,
+  "hi": 134,
+  "points": 352716,
+  "forward": 7246,
+  "reverse": 14357,
+  "kept": 186641,
+  "adaptive": 352716,
+  "chamber_loss_lower_bound": 0
+ },
+ {
+  "lo": 135,
+  "hi": 135,
+  "points": 167960,
+  "forward": 2136,
+  "reverse": 5209,
+  "kept": 67717,
+  "adaptive": 167960,
+  "chamber_loss_lower_bound": 0
+ },
+ {
+  "lo": 136,
+  "hi": 136,
+  "points": 75582,
+  "forward": 989,
+  "reverse": 1989,
+  "kept": 25857,
+  "adaptive": 75582,
+  "chamber_loss_lower_bound": 0
+ },
+ {
+  "lo": 137,
+  "hi": 137,
+  "points": 31824,
+  "forward": 472,
+  "reverse": 956,
+  "kept": 12428,
+  "adaptive": 31824,
+  "chamber_loss_lower_bound": 0
+ },
+ {
+  "lo": 138,
+  "hi": 138,
+  "points": 12376,
+  "forward": 45,
+  "reverse": 481,
+  "kept": 6253,
+  "adaptive": 12376,
+  "chamber_loss_lower_bound": 0
+ },
+ {
+  "lo": 139,
+  "hi": 139,
+  "points": 4368,
+  "forward": 0,
+  "reverse": 192,
+  "kept": 2496,
+  "adaptive": 4368,
+  "chamber_loss_lower_bound": 0
+ },
+ {
+  "lo": 140,
+  "hi": 140,
+  "points": 1365,
+  "forward": 0,
+  "reverse": 72,
+  "kept": 936,
+  "adaptive": 1365,
+  "chamber_loss_lower_bound": 0
+ },
+ {
+  "lo": 141,
+  "hi": 141,
+  "points": 364,
+  "forward": 0,
+  "reverse": 21,
+  "kept": 273,
+  "adaptive": 364,
+  "chamber_loss_lower_bound": 0
+ },
+ {
+  "lo": 142,
+  "hi": 142,
+  "points": 78,
+  "forward": 0,
+  "reverse": 6,
+  "kept": 78,
+  "adaptive": 78,
+  "chamber_loss_lower_bound": 0
+ },
+ {
+  "lo": 143,
+  "hi": 144,
+  "points": 13,
+  "forward": 0,
+  "reverse": 0,
+  "kept": 0,
+  "adaptive": 0,
+  "chamber_loss_lower_bound": 13
+ }
+]

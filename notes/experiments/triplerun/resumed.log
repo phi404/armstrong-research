@@ -1,0 +1,37 @@
+X14_4_2 14 2002 timeout/unknown
+uncovered 14 4 5 4
+X14_5_1 14 2002 timeout/unknown
+uncovered 14 4 5 5
+X14_4_2 14 2002 timeout/unknown
+uncovered 14 6 9 4
+X14_5_1 14 2002 timeout/unknown
+uncovered 14 6 9 5
+uncovered 14 6 9 6
+uncovered 14 6 9 7
+uncovered 14 6 9 8
+X14_9_1 14 2002 timeout/unknown
+uncovered 14 6 9 9
+X14_4_2 14 2002 timeout/unknown
+uncovered 14 10 11 4
+X14_5_1 14 2002 timeout/unknown
+uncovered 14 10 11 5
+uncovered 14 10 11 6
+uncovered 14 10 11 7
+uncovered 14 10 11 8
+X14_9_1 14 2002 timeout/unknown
+uncovered 14 10 11 9
+X14_10_2 14 2002 timeout/unknown
+uncovered 14 10 11 10
+X14_4_2 14 2002 timeout/unknown
+uncovered 14 12 13 4
+X14_5_1 14 2002 timeout/unknown
+uncovered 14 12 13 5
+uncovered 14 12 13 6
+uncovered 14 12 13 7
+Y8_12_13_6 6 672 empty clause: impossible phase or edge
+uncovered 14 12 13 8
+X14_9_1 14 2002 timeout/unknown
+uncovered 14 12 13 9
+X14_10_2 14 2002 timeout/unknown
+uncovered 14 12 13 10
+14 factor certificates 14

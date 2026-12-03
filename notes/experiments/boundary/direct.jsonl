@@ -1,0 +1,5 @@
+{"a": 3, "parts": 3, "full_box": 9}
+{"a": 4, "parts": 7, "full_box": 64}
+{"a": 5, "parts": 25, "full_box": 625}
+{"a": 6, "parts": 31, "full_box": 7776}
+{"a": 7, "parts": 161, "full_box": 117649}

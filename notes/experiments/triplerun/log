@@ -1,0 +1,99 @@
+5 1 10 2 0.066
+7 1 28 unsat
+7 2 7 1 0.008
+8 1 40 unsat
+8 2 16 2 0.008
+10 1 70 unsat
+10 2 40 unsat
+10 3 10 1 0.007
+11 1 88 unsat
+11 2 55 unsat
+11 3 22 2 0.008
+13 1 130 unsat
+13 2 91 unsat
+13 3 52 unsat
+13 4 13 1 0.007
+14 1 154 unsat
+14 2 112 unsat
+14 3 70 unsat
+14 4 28 2 0.008
+16 1 208 unsat
+16 2 160 unsat
+16 3 112 unsat
+16 4 64 4 0.011
+16 5 16 1 0.006
+17 1 238 unsat
+17 2 187 unsat
+17 3 136 unsat
+17 4 85 unsat
+17 5 34 2 0.008
+19 1 304 unsat
+19 2 247 unsat
+19 3 190 unsat
+19 4 133 unsat
+19 5 76 unsat
+19 6 19 1 0.007
+20 1 340 unsat
+20 2 280 unsat
+20 3 220 unsat
+20 4 160 unsat
+20 5 100 5 0.014
+20 6 40 2 0.007
+22 1 418 unsat
+22 2 352 unsat
+22 3 286 unsat
+22 4 220 unsat
+22 5 154 unsat
+22 6 88 unsat
+22 7 22 1 0.008
+23 1 460 unsat
+23 2 391 unsat
+23 3 322 unsat
+23 4 253 unsat
+23 5 184 unsat
+23 6 115 unsat
+23 7 46 2 0.01
+25 1 550 unsat
+25 2 475 unsat
+25 3 400 unsat
+25 4 325 unsat
+25 5 250 unsat
+25 6 175 unsat
+25 7 100 unsat
+25 8 25 1 0.007
+26 1 598 unsat
+26 2 520 unsat
+26 3 442 unsat
+26 4 364 unsat
+26 5 286 unsat
+26 6 208 unsat
+26 7 130 unsat
+26 8 52 2 0.009
+28 1 700 unsat
+28 2 616 unsat
+28 3 532 unsat
+28 4 448 unsat
+28 5 364 unsat
+28 6 280 unsat
+28 7 196 7 0.027
+28 8 112 4 0.009
+28 9 28 1 0.002
+29 1 754 unsat
+29 2 667 unsat
+29 3 580 unsat
+29 4 493 unsat
+29 5 406 unsat
+29 6 319 unsat
+29 7 232 unsat
+29 8 145 unsat
+29 9 58 2 0.011
+31 1 868 unsat
+31 2 775 unsat
+31 3 682 unsat
+31 4 589 unsat
+31 5 496 unsat
+31 6 403 unsat
+31 7 310 unsat
+31 8 217 unsat
+31 9 124 unsat
+31 10 31 1 0.008

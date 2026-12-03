@@ -1,0 +1,730 @@
+[
+ {
+  "lo": 0,
+  "hi": 1,
+  "points": 11,
+  "forward": 0,
+  "reverse": 0,
+  "kept": 0
+ },
+ {
+  "lo": 2,
+  "hi": 2,
+  "points": 55,
+  "forward": 5,
+  "reverse": 0,
+  "kept": 55
+ },
+ {
+  "lo": 3,
+  "hi": 3,
+  "points": 220,
+  "forward": 17,
+  "reverse": 0,
+  "kept": 187
+ },
+ {
+  "lo": 4,
+  "hi": 4,
+  "points": 715,
+  "forward": 46,
+  "reverse": 0,
+  "kept": 506
+ },
+ {
+  "lo": 5,
+  "hi": 5,
+  "points": 2002,
+  "forward": 103,
+  "reverse": 0,
+  "kept": 1133
+ },
+ {
+  "lo": 6,
+  "hi": 6,
+  "points": 5005,
+  "forward": 185,
+  "reverse": 92,
+  "kept": 2035
+ },
+ {
+  "lo": 7,
+  "hi": 7,
+  "points": 11440,
+  "forward": 352,
+  "reverse": 380,
+  "kept": 4180
+ },
+ {
+  "lo": 8,
+  "hi": 8,
+  "points": 24310,
+  "forward": 798,
+  "reverse": 1186,
+  "kept": 13046
+ },
+ {
+  "lo": 9,
+  "hi": 9,
+  "points": 48620,
+  "forward": 2103,
+  "reverse": 3366,
+  "kept": 37026
+ },
+ {
+  "lo": 10,
+  "hi": 10,
+  "points": 92378,
+  "forward": 5935,
+  "reverse": 8398,
+  "kept": 92378
+ },
+ {
+  "lo": 11,
+  "hi": 12,
+  "points": 461780,
+  "forward": 41073,
+  "reverse": 41507,
+  "kept": 456577
+ },
+ {
+  "lo": 13,
+  "hi": 13,
+  "points": 496870,
+  "forward": 45170,
+  "reverse": 40688,
+  "kept": 496870
+ },
+ {
+  "lo": 14,
+  "hi": 14,
+  "points": 814990,
+  "forward": 65939,
+  "reverse": 51121,
+  "kept": 725329
+ },
+ {
+  "lo": 15,
+  "hi": 15,
+  "points": 1300354,
+  "forward": 98586,
+  "reverse": 65042,
+  "kept": 1084446
+ },
+ {
+  "lo": 16,
+  "hi": 16,
+  "points": 2022955,
+  "forward": 137678,
+  "reverse": 91632,
+  "kept": 1514458
+ },
+ {
+  "lo": 17,
+  "hi": 17,
+  "points": 3074500,
+  "forward": 184308,
+  "reverse": 151818,
+  "kept": 2027388
+ },
+ {
+  "lo": 18,
+  "hi": 18,
+  "points": 4572425,
+  "forward": 248071,
+  "reverse": 288394,
+  "kept": 3172334
+ },
+ {
+  "lo": 19,
+  "hi": 19,
+  "points": 6663800,
+  "forward": 369021,
+  "reverse": 492644,
+  "kept": 5419084
+ },
+ {
+  "lo": 20,
+  "hi": 20,
+  "points": 9528805,
+  "forward": 601293,
+  "reverse": 788380,
+  "kept": 8672180
+ },
+ {
+  "lo": 21,
+  "hi": 21,
+  "points": 13383370,
+  "forward": 1048511,
+  "reverse": 1216670,
+  "kept": 13383370
+ },
+ {
+  "lo": 22,
+  "hi": 23,
+  "points": 43590470,
+  "forward": 3934491,
+  "reverse": 3946186,
+  "kept": 43408046
+ },
+ {
+  "lo": 24,
+  "hi": 24,
+  "points": 33595375,
+  "forward": 3054125,
+  "reverse": 2829315,
+  "kept": 33595375
+ },
+ {
+  "lo": 25,
+  "hi": 25,
+  "points": 44289256,
+  "forward": 3753650,
+  "reverse": 3183961,
+  "kept": 41290150
+ },
+ {
+  "lo": 26,
+  "hi": 26,
+  "points": 57564595,
+  "forward": 4657111,
+  "reverse": 3571056,
+  "kept": 51228221
+ },
+ {
+  "lo": 27,
+  "hi": 27,
+  "points": 73803620,
+  "forward": 5565917,
+  "reverse": 4420735,
+  "kept": 61225087
+ },
+ {
+  "lo": 28,
+  "hi": 28,
+  "points": 93383345,
+  "forward": 6509197,
+  "reverse": 6132742,
+  "kept": 71601167
+ },
+ {
+  "lo": 29,
+  "hi": 29,
+  "points": 116658190,
+  "forward": 7599100,
+  "reverse": 8685150,
+  "kept": 95536650
+ },
+ {
+  "lo": 30,
+  "hi": 30,
+  "points": 143940082,
+  "forward": 9468388,
+  "reverse": 11708997,
+  "kept": 128798967
+ },
+ {
+  "lo": 31,
+  "hi": 31,
+  "points": 175476730,
+  "forward": 12539894,
+  "reverse": 15149272,
+  "kept": 166641992
+ },
+ {
+  "lo": 32,
+  "hi": 32,
+  "points": 211429075,
+  "forward": 17522224,
+  "reverse": 19220825,
+  "kept": 211429075
+ },
+ {
+  "lo": 33,
+  "hi": 34,
+  "points": 548508785,
+  "forward": 49658759,
+  "reverse": 49708871,
+  "kept": 546797581
+ },
+ {
+  "lo": 35,
+  "hi": 35,
+  "points": 345636808,
+  "forward": 31421528,
+  "reverse": 29481095,
+  "kept": 345636808
+ },
+ {
+  "lo": 36,
+  "hi": 36,
+  "points": 398397725,
+  "forward": 34554251,
+  "reverse": 29928491,
+  "kept": 380096761
+ },
+ {
+  "lo": 37,
+  "hi": 37,
+  "points": 454393610,
+  "forward": 38019863,
+  "reverse": 30995200,
+  "kept": 418218493
+ },
+ {
+  "lo": 38,
+  "hi": 38,
+  "points": 512909980,
+  "forward": 40689602,
+  "reverse": 34874186,
+  "kept": 447585622
+ },
+ {
+  "lo": 39,
+  "hi": 39,
+  "points": 573074590,
+  "forward": 42770604,
+  "reverse": 42023248,
+  "kept": 470476644
+ },
+ {
+  "lo": 40,
+  "hi": 40,
+  "points": 633873559,
+  "forward": 44606269,
+  "reverse": 50302897,
+  "kept": 553331867
+ },
+ {
+  "lo": 41,
+  "hi": 41,
+  "points": 694175680,
+  "forward": 48851773,
+  "reverse": 58469619,
+  "kept": 643165809
+ },
+ {
+  "lo": 42,
+  "hi": 42,
+  "points": 752764375,
+  "forward": 56557585,
+  "reverse": 65924852,
+  "kept": 725173372
+ },
+ {
+  "lo": 43,
+  "hi": 43,
+  "points": 808376140,
+  "forward": 68519665,
+  "reverse": 73488740,
+  "kept": 808376140
+ },
+ {
+  "lo": 44,
+  "hi": 45,
+  "points": 1765386645,
+  "forward": 159998784,
+  "reverse": 160040063,
+  "kept": 1760440693
+ },
+ {
+  "lo": 46,
+  "hi": 46,
+  "points": 944937620,
+  "forward": 85903420,
+  "reverse": 80738284,
+  "kept": 944937620
+ },
+ {
+  "lo": 47,
+  "hi": 47,
+  "points": 976626970,
+  "forward": 85578860,
+  "reverse": 74335564,
+  "kept": 941367460
+ },
+ {
+  "lo": 48,
+  "hi": 48,
+  "points": 999884545,
+  "forward": 84783852,
+  "reverse": 70957564,
+  "kept": 932622372
+ },
+ {
+  "lo": 49,
+  "hi": 49,
+  "points": 1014093520,
+  "forward": 81816317,
+  "reverse": 72284700,
+  "kept": 899979487
+ },
+ {
+  "lo": 50,
+  "hi": 50,
+  "points": 1018872811,
+  "forward": 77332018,
+  "reverse": 77332018,
+  "kept": 850652198
+ },
+ {
+  "lo": 51,
+  "hi": 51,
+  "points": 1014093520,
+  "forward": 72284700,
+  "reverse": 81816317,
+  "kept": 899979487
+ },
+ {
+  "lo": 52,
+  "hi": 52,
+  "points": 999884545,
+  "forward": 70957564,
+  "reverse": 84783852,
+  "kept": 932622372
+ },
+ {
+  "lo": 53,
+  "hi": 53,
+  "points": 976626970,
+  "forward": 74335564,
+  "reverse": 85578860,
+  "kept": 941367460
+ },
+ {
+  "lo": 54,
+  "hi": 54,
+  "points": 944937620,
+  "forward": 80738284,
+  "reverse": 85903420,
+  "kept": 944937620
+ },
+ {
+  "lo": 55,
+  "hi": 56,
+  "points": 1765386645,
+  "forward": 160040063,
+  "reverse": 159998784,
+  "kept": 1760440693
+ },
+ {
+  "lo": 57,
+  "hi": 57,
+  "points": 808376140,
+  "forward": 73488740,
+  "reverse": 68519665,
+  "kept": 808376140
+ },
+ {
+  "lo": 58,
+  "hi": 58,
+  "points": 752764375,
+  "forward": 65924852,
+  "reverse": 56557585,
+  "kept": 725173372
+ },
+ {
+  "lo": 59,
+  "hi": 59,
+  "points": 694175680,
+  "forward": 58469619,
+  "reverse": 48851773,
+  "kept": 643165809
+ },
+ {
+  "lo": 60,
+  "hi": 60,
+  "points": 633873559,
+  "forward": 50302897,
+  "reverse": 44606269,
+  "kept": 553331867
+ },
+ {
+  "lo": 61,
+  "hi": 61,
+  "points": 573074590,
+  "forward": 42023248,
+  "reverse": 42770604,
+  "kept": 470476644
+ },
+ {
+  "lo": 62,
+  "hi": 62,
+  "points": 512909980,
+  "forward": 34874186,
+  "reverse": 40689602,
+  "kept": 447585622
+ },
+ {
+  "lo": 63,
+  "hi": 63,
+  "points": 454393610,
+  "forward": 30995200,
+  "reverse": 38019863,
+  "kept": 418218493
+ },
+ {
+  "lo": 64,
+  "hi": 64,
+  "points": 398397725,
+  "forward": 29928491,
+  "reverse": 34554251,
+  "kept": 380096761
+ },
+ {
+  "lo": 65,
+  "hi": 65,
+  "points": 345636808,
+  "forward": 29481095,
+  "reverse": 31421528,
+  "kept": 345636808
+ },
+ {
+  "lo": 66,
+  "hi": 67,
+  "points": 548508785,
+  "forward": 49708871,
+  "reverse": 49658759,
+  "kept": 546797581
+ },
+ {
+  "lo": 68,
+  "hi": 68,
+  "points": 211429075,
+  "forward": 19220825,
+  "reverse": 17522224,
+  "kept": 211429075
+ },
+ {
+  "lo": 69,
+  "hi": 69,
+  "points": 175476730,
+  "forward": 15149272,
+  "reverse": 12539894,
+  "kept": 166641992
+ },
+ {
+  "lo": 70,
+  "hi": 70,
+  "points": 143940082,
+  "forward": 11708997,
+  "reverse": 9468388,
+  "kept": 128798967
+ },
+ {
+  "lo": 71,
+  "hi": 71,
+  "points": 116658190,
+  "forward": 8685150,
+  "reverse": 7599100,
+  "kept": 95536650
+ },
+ {
+  "lo": 72,
+  "hi": 72,
+  "points": 93383345,
+  "forward": 6132742,
+  "reverse": 6509197,
+  "kept": 71601167
+ },
+ {
+  "lo": 73,
+  "hi": 73,
+  "points": 73803620,
+  "forward": 4420735,
+  "reverse": 5565917,
+  "kept": 61225087
+ },
+ {
+  "lo": 74,
+  "hi": 74,
+  "points": 57564595,
+  "forward": 3571056,
+  "reverse": 4657111,
+  "kept": 51228221
+ },
+ {
+  "lo": 75,
+  "hi": 75,
+  "points": 44289256,
+  "forward": 3183961,
+  "reverse": 3753650,
+  "kept": 41290150
+ },
+ {
+  "lo": 76,
+  "hi": 76,
+  "points": 33595375,
+  "forward": 2829315,
+  "reverse": 3054125,
+  "kept": 33595375
+ },
+ {
+  "lo": 77,
+  "hi": 78,
+  "points": 43590470,
+  "forward": 3946186,
+  "reverse": 3934491,
+  "kept": 43408046
+ },
+ {
+  "lo": 79,
+  "hi": 79,
+  "points": 13383370,
+  "forward": 1216670,
+  "reverse": 1048511,
+  "kept": 13383370
+ },
+ {
+  "lo": 80,
+  "hi": 80,
+  "points": 9528805,
+  "forward": 788380,
+  "reverse": 601293,
+  "kept": 8672180
+ },
+ {
+  "lo": 81,
+  "hi": 81,
+  "points": 6663800,
+  "forward": 492644,
+  "reverse": 369021,
+  "kept": 5419084
+ },
+ {
+  "lo": 82,
+  "hi": 82,
+  "points": 4572425,
+  "forward": 288394,
+  "reverse": 248071,
+  "kept": 3172334
+ },
+ {
+  "lo": 83,
+  "hi": 83,
+  "points": 3074500,
+  "forward": 151818,
+  "reverse": 184308,
+  "kept": 2027388
+ },
+ {
+  "lo": 84,
+  "hi": 84,
+  "points": 2022955,
+  "forward": 91632,
+  "reverse": 137678,
+  "kept": 1514458
+ },
+ {
+  "lo": 85,
+  "hi": 85,
+  "points": 1300354,
+  "forward": 65042,
+  "reverse": 98586,
+  "kept": 1084446
+ },
+ {
+  "lo": 86,
+  "hi": 86,
+  "points": 814990,
+  "forward": 51121,
+  "reverse": 65939,
+  "kept": 725329
+ },
+ {
+  "lo": 87,
+  "hi": 87,
+  "points": 496870,
+  "forward": 40688,
+  "reverse": 45170,
+  "kept": 496870
+ },
+ {
+  "lo": 88,
+  "hi": 89,
+  "points": 461780,
+  "forward": 41507,
+  "reverse": 41073,
+  "kept": 456577
+ },
+ {
+  "lo": 90,
+  "hi": 90,
+  "points": 92378,
+  "forward": 8398,
+  "reverse": 5935,
+  "kept": 92378
+ },
+ {
+  "lo": 91,
+  "hi": 91,
+  "points": 48620,
+  "forward": 3366,
+  "reverse": 2103,
+  "kept": 37026
+ },
+ {
+  "lo": 92,
+  "hi": 92,
+  "points": 24310,
+  "forward": 1186,
+  "reverse": 798,
+  "kept": 13046
+ },
+ {
+  "lo": 93,
+  "hi": 93,
+  "points": 11440,
+  "forward": 380,
+  "reverse": 352,
+  "kept": 4180
+ },
+ {
+  "lo": 94,
+  "hi": 94,
+  "points": 5005,
+  "forward": 92,
+  "reverse": 185,
+  "kept": 2035
+ },
+ {
+  "lo": 95,
+  "hi": 95,
+  "points": 2002,
+  "forward": 0,
+  "reverse": 103,
+  "kept": 1133
+ },
+ {
+  "lo": 96,
+  "hi": 96,
+  "points": 715,
+  "forward": 0,
+  "reverse": 46,
+  "kept": 506
+ },
+ {
+  "lo": 97,
+  "hi": 97,
+  "points": 220,
+  "forward": 0,
+  "reverse": 17,
+  "kept": 187
+ },
+ {
+  "lo": 98,
+  "hi": 98,
+  "points": 55,
+  "forward": 0,
+  "reverse": 5,
+  "kept": 55
+ },
+ {
+  "lo": 99,
+  "hi": 100,
+  "points": 11,
+  "forward": 0,
+  "reverse": 0,
+  "kept": 0
+ }
+]

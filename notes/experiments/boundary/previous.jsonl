@@ -1,0 +1,5 @@
+{"file": "a3", "sha256": "892a8e3f92598a241dd160d8c5d47ec63dc2cf6f866e0ff8067eb5e70258e058", "a": 3, "ribbons": 3, "points": 9, "requested_distinct": false, "mixed_D": 0}
+{"file": "a4", "sha256": "e530361bb4425d06e59662df1135d635dae2638681ef06a7ab2182b346dce586", "a": 4, "ribbons": 16, "points": 64, "requested_distinct": false, "mixed_D": 4}
+{"file": "a5", "sha256": "5a86a57a5952467fd09dfe1466e1e74d92a54c0541d1e82c6638907437cb527c", "a": 5, "ribbons": 125, "points": 625, "requested_distinct": false, "mixed_D": 6}
+{"file": "a6", "sha256": "273a99b633a5970401c54c31372b7547bc1cc4b411d17adc73c2e117955fb90e", "a": 6, "ribbons": 1296, "points": 7776, "requested_distinct": false, "mixed_D": 354}
+{"file": "a6_distinct", "sha256": "de94dd106cd4093636f545a2a7bc67b8767d6c459f4022969730a834dee80703", "a": 6, "ribbons": 1296, "points": 7776, "requested_distinct": true, "mixed_D": 511}

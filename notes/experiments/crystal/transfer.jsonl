@@ -1,0 +1,6 @@
+{"k": 1, "words": 7, "chains": 1, "patterns": 1}
+{"k": 2, "words": 49, "chains": 7, "patterns": 2}
+{"k": 3, "words": 343, "chains": 49, "patterns": 4}
+{"k": 4, "words": 2401, "chains": 343, "patterns": 8}
+{"k": 5, "words": 16807, "chains": 2401, "patterns": 16}
+{"k": 6, "words": 117649, "chains": 16807, "patterns": 32}

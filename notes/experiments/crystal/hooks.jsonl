@@ -1,0 +1,8 @@
+{"p": 1, "q": 0, "tableaux": 8, "chains": 1}
+{"p": 0, "q": 3, "tableaux": 120, "chains": 15}
+{"p": 5, "q": 0, "tableaux": 792, "chains": 99}
+{"p": 2, "q": 1, "tableaux": 280, "chains": 35}
+{"p": 1, "q": 2, "tableaux": 280, "chains": 35}
+{"p": 3, "q": 2, "tableaux": 4032, "chains": 504}
+{"p": 2, "q": 3, "tableaux": 4032, "chains": 504}
+{"p": 9, "q": 0, "tableaux": 11440, "chains": 1430}

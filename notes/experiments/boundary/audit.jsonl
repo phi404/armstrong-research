@@ -1,0 +1,3 @@
+{"p": 7, "verified_columns_paths": 18, "obstruction_examples": 4, "complete_cuts": 24, "complete_points": 67494, "remaining_cuts": 7, "uncovered": 1064, "new_cuts": 6, "new_points": 32998}
+{"p": 11, "verified_columns_paths": 186, "obstruction_examples": 18, "complete_cuts": 48, "complete_points": 9431877730, "remaining_cuts": 43, "uncovered": 40527883, "new_cuts": 14, "new_points": 4715797702}
+{"p": 13, "verified_columns_paths": 630, "obstruction_examples": 28, "complete_cuts": 60, "complete_points": 7168642868556, "remaining_cuts": 73, "uncovered": 110504705961, "new_cuts": 18, "new_points": 3584319376482}
